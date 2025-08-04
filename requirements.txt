@@ -1,0 +1,4 @@
+flask
+sqlite-utils
+pydantic
+watchdog
